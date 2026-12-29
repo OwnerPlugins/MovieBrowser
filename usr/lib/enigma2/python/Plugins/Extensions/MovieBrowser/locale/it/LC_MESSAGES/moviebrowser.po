@@ -15,103 +15,70 @@ msgstr ""
 
 #, fuzzy
 msgid "%s Movie imported into Database."
-msgstr ""
-"\n"
-"%s Film importato nel database."
+msgstr "%s Film importato nel database."
 
 #, fuzzy
 msgid ""
 "%s Movie imported into Database.\n"
 "%s orphaned Database Entries deleted."
-msgstr ""
-"\n"
-"%s Film importato nel database.\n"
-"%s Voci del database orfane eliminate."
+msgstr "%s Film importato nel database.\n%s Voci del database orfane eliminate."
 
 #, fuzzy
 msgid ""
 "%s Movie imported into Database.\n"
 "%s orphaned Database Entry deleted."
-msgstr ""
-"\n"
-"%s Film importato nel database.\n"
-"%s Voce del database orfana eliminata."
+msgstr "%s Film importato nel database.\n%s Voce del database orfana eliminata."
 
 #, fuzzy
 msgid "%s Movies and %s Series imported into Database."
-msgstr ""
-"\n"
-"%s film e %s serie importati nel database."
+msgstr "%s film e %s serie importati nel database."
 
 #, fuzzy
 msgid ""
 "%s Movies and %s Series imported into Database.\n"
 "%s orphaned Database Entries deleted."
-msgstr ""
-"\n"
-"%s film e %s serie importati nel database.\n"
-"%s voci del database orfane eliminate."
+msgstr "%s film e %s serie importati nel database.\n%s voci del database orfane eliminate."
 
 #, fuzzy
 msgid ""
 "%s Movies and %s Series imported into Database.\n"
 "%s orphaned Database Entry deleted."
-msgstr ""
-"\n"
-"%s film e %s serie importati nel database.\n"
-"%s voce del database orfana eliminata."
+msgstr "%s film e %s serie importati nel database.\n%s voce del database orfana eliminata."
 
 #, fuzzy
 msgid "%s Movies imported into Database."
-msgstr ""
-"\n"
-"%s Film importati nel database."
+msgstr "%s Film importati nel database."
 
 #, fuzzy
 msgid ""
 "%s Movies imported into Database.\n"
 "%s orphaned Database Entries deleted."
-msgstr ""
-"\n"
-"%s Film importati nel database.\n"
-"%s Voci del database orfane eliminate."
+msgstr "%s Film importati nel database.\n%s Voci del database orfane eliminate."
 
 #, fuzzy
 msgid ""
 "%s Movies imported into Database.\n"
 "%s orphaned Database Entry deleted."
-msgstr ""
-"\n"
-"%s Film importati nel database.\n"
-"%s Voce del database orfana eliminata."
+msgstr "%s Film importati nel database.\n%s Voce del database orfana eliminata."
 
 #, fuzzy
 msgid "%s Series imported into Database."
-msgstr ""
-"\n"
-"%s Serie importata nel database."
+msgstr "%s Serie importata nel database."
 
 #, fuzzy
 msgid ""
 "%s Series imported into Database.\n"
 "%s orphaned Database Entries deleted."
-msgstr ""
-"\n"
-"Serie \n"
-"%s importate nel database. Voci del database orfane \n"
-"%s eliminate."
+msgstr "Serie \n%s importate nel database. Voci del database orfane \n%s eliminate."
 
 #, fuzzy
 msgid ""
 "%s Series imported into Database.\n"
 "%s orphaned Database Entry deleted."
-msgstr ""
-"\n"
-"%s Serie importata nel database.\n"
-"%s Voce di database orfana eliminata."
+msgstr "%s Serie importata nel database.\n%s Voce di database orfana eliminata."
 
 msgid "%s min"
-msgstr "%s minimo"
+msgstr "%s min"
 
 #, fuzzy
 msgid ""
@@ -119,26 +86,18 @@ msgid ""
 "Start time: %s\n"
 "End time: %s\n"
 "Orphaned Backdrops/Posters removed: %s"
-msgstr ""
-"*******Pulizia cartella cache*******\n"
-"Ora di inizio: %s\n"
-"Ora di fine: %s\n"
-"Sfondi/poster orfani rimossi: %s\n"
-"\n"
+msgstr "*******Pulizia cartella cache*******\nOra di inizio: %s\nOra di fine: %s\nSfondi/poster orfani rimossi: %s"
 
 #, fuzzy
 msgid ""
 "*******Movie Browser Database Update Timer*******\n"
 "Initial Update Timer started: %s\n"
 "Timer Value (min): %s"
-msgstr ""
-"*******Timer aggiornamento database browser filmati*******\n"
-"Timer aggiornamento iniziale avviato: %s\n"
-"Valore timer (min): %s\n"
+msgstr "*******Timer aggiornamento database browser filmati*******\nTimer aggiornamento iniziale avviato: %s\nValore timer (min): %s"
 
 #, fuzzy
 msgid "*******Movie Browser Database Update*******"
-msgstr "*******Aggiornamento del database del browser dei film*******\n"
+msgstr "*******Aggiornamento del database del browser dei film*******"
 
 msgid ""
 "*******Movie Browser Database Update*******\n"
@@ -225,43 +184,31 @@ msgstr "Pulsante 9: selezione del genere del film"
 msgid ""
 "Cache Folder %s not reachable:\n"
 "Cleanup Cache Folder canceled."
-msgstr ""
-"\n"
-"Cartella cache %s non raggiungibile:\n"
-"Pulizia cartella cache annullata."
+msgstr "Cartella cache %s non raggiungibile:\nPulizia cartella cache annullata."
 
 #, fuzzy
 msgid ""
 "Cache Folder %s not reachable:\n"
 "Movie Browser Database Backup canceled."
-msgstr ""
-"\n"
-"Cartella cache %s non raggiungibile:\n"
-"Backup del database del browser dei film annullato."
+msgstr "Cartella cache %s non raggiungibile:\nBackup del database del browser dei film annullato."
 
 #, fuzzy
 msgid ""
 "Cache Folder %s not reachable:\n"
 "Movie Browser Database Restore canceled."
-msgstr ""
-"\n"
-"Cartella cache %s non raggiungibile:\n"
-"Ripristino database browser film annullato."
+msgstr "Cartella cache %s non raggiungibile:\nRipristino database browser film annullato."
 
 #, fuzzy
 msgid ""
 "Cache Folder %s not reachable:\n"
 "Movie Browser Database Update canceled."
-msgstr ""
-"\n"
-"Cartella cache %s non raggiungibile:\n"
-"Aggiornamento database browser film annullato."
+msgstr "Cartella cache %s non raggiungibile:\nAggiornamento database browser film annullato."
 
 msgid "Cache Folder:"
 msgstr "Cartella cache:"
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid ""
 "Cannot update with TMDb: ID is not numeric\n"
@@ -299,10 +246,7 @@ msgstr "Registro della cartella della cache di pulizia"
 msgid ""
 "Cleanup Cache Folder finished:\n"
 "%s orphaned Backdrops or Posters removed."
-msgstr ""
-"\n"
-"Pulizia cartella cache completata: \n"
-"%s sfondi o poster orfani rimossi."
+msgstr "Pulizia cartella cache completata: \n%s sfondi o poster orfani rimossi."
 
 msgid "Cleanup Cache Folder:"
 msgstr "Cartella cache di pulizia:"
@@ -315,9 +259,7 @@ msgstr "Creatore:"
 
 #, fuzzy
 msgid "DVD Player Plugin not installed."
-msgstr ""
-"\n"
-"Plugin del lettore DVD non installato."
+msgstr "Plugin del lettore DVD non installato."
 
 msgid "Dark"
 msgstr "Buio"
@@ -329,37 +271,26 @@ msgstr "Banca dati"
 msgid ""
 "Database %s not found:\n"
 "Cleanup Cache Folder canceled."
-msgstr ""
-"\n"
-"Database %s non trovato:\n"
-"Ripulisci cartella cache annullata."
+msgstr "Database %s non trovato:\nRipulisci cartella cache annullata."
 
 #, fuzzy
 msgid ""
 "Database %s not found:\n"
 "Movie Browser Database Backup canceled."
-msgstr ""
-"\n"
-"Database %s non trovato:\n"
-"Backup del database del browser dei film annullato."
+msgstr "Database %s non trovato:\nBackup del database del browser dei film annullato."
 
 #, fuzzy
 msgid ""
 "Database Backup %s not found:\n"
 "Movie Browser Database Restore canceled."
-msgstr ""
-"\n"
-"Backup database %s non trovato:\n"
-"Ripristino database browser film annullato."
+msgstr "Backup database %s non trovato:\nRipristino database browser film annullato."
 
 msgid "Database Editor:"
 msgstr "Redattore della banca dati:"
 
 #, fuzzy
 msgid "Database Error: Entry without runtime"
-msgstr ""
-"\n"
-"Errore database: voce senza runtime"
+msgstr "Errore database: voce senza runtime"
 
 msgid "Database Timer Log"
 msgstr "Registro del timer del database"
@@ -371,25 +302,19 @@ msgstr "Registro di aggiornamento del database"
 msgid ""
 "Database Update Timer started: %s\n"
 "Timer Value (min): %s"
-msgstr ""
-"Avviato timer aggiornamento database: %s\n"
-"Valore timer (min): %s\n"
+msgstr "Avviato timer aggiornamento database: %s\nValore timer (min): %s"
 
 #, fuzzy
 msgid "Database Update Timer stopped: %s"
-msgstr "Il timer di aggiornamento del database è stato interrotto: %s\n"
+msgstr "Il timer di aggiornamento del database è stato interrotto: %s"
 
 #, fuzzy
 msgid "Database backed up to %s"
-msgstr ""
-"\n"
-"Backup del database su %s"
+msgstr "Backup del database su %s"
 
 #, fuzzy
 msgid "Database restored from %s"
-msgstr ""
-"\n"
-"Database ripristinato da %s"
+msgstr "Database ripristinato da %s"
 
 msgid "Delete Movie File"
 msgstr "Elimina file filmato"
@@ -510,7 +435,7 @@ msgstr "Data di creazione del filmato decrescente"
 
 #, fuzzy
 msgid "Movie Database Update started: %s"
-msgstr "Aggiornamento del database dei film avviato: %s\n"
+msgstr "Aggiornamento del database dei film avviato: %s"
 
 msgid "Movie File Information"
 msgstr "Informazioni sul file del film"
@@ -522,10 +447,7 @@ msgstr "Cartella film"
 msgid ""
 "Movie Folder %s not reachable:\n"
 "Movie Browser Database Update canceled."
-msgstr ""
-"\n"
-"Cartella film %s non raggiungibile:\n"
-"Aggiornamento database browser film annullato."
+msgstr "Cartella film %s non raggiungibile:\nAggiornamento database browser film annullato."
 
 msgid "Movie Folder Ascending"
 msgstr "Cartella del filmato crescente"
@@ -568,9 +490,7 @@ msgstr "Titolo del film Z-A"
 
 #, fuzzy
 msgid "Movie file %s not available."
-msgstr ""
-"\n"
-"File filmato %s non disponibile."
+msgstr "File filmato %s non disponibile."
 
 msgid "Movies"
 msgstr "Film"
@@ -595,51 +515,35 @@ msgstr "NO"
 
 #, fuzzy
 msgid "No TMDb Results for %s."
-msgstr ""
-"\n"
-"Nessun risultato TMDb per %s."
+msgstr "Nessun risultato TMDb per %s."
 
 #, fuzzy
 msgid "No TheTVDb Results for %s."
-msgstr ""
-"\n"
-"Nessun risultato TheTVDb per %s."
+msgstr "Nessun risultato TheTVDb per %s."
 
 #, fuzzy
 msgid ""
 "No new Movies or Series found.\n"
 "%s orphaned Database Entries deleted."
-msgstr ""
-"\n"
-"Nessun nuovo film o serie trovato.\n"
-"%s voci del database orfane eliminate."
+msgstr "Nessun nuovo film o serie trovato.\n%s voci del database orfane eliminate."
 
 #, fuzzy
 msgid ""
 "No new Movies or Series found.\n"
 "%s orphaned Database Entry deleted."
-msgstr ""
-"\n"
-"Nessun nuovo film o serie trovato.\n"
-"%s voce di database orfana eliminata."
+msgstr "Nessun nuovo film o serie trovato.\n%s voce di database orfana eliminata."
 
 #, fuzzy
 msgid ""
 "No new Movies or Series found:\n"
 "Your Database is up to date."
-msgstr ""
-"\n"
-"Nessun nuovo film o serie trovato:\n"
-"Il tuo database è aggiornato."
+msgstr "Nessun nuovo film o serie trovato:\nIl tuo database è aggiornato."
 
 #, fuzzy
 msgid ""
 "No orphaned Backdrops or Posters found:\n"
 "Your Cache Folder is clean."
-msgstr ""
-"\n"
-"Nessuno sfondo o poster orfano è stato trovato:\n"
-"La tua cartella cache è pulita."
+msgstr "Nessuno sfondo o poster orfano è stato trovato:\nLa tua cartella cache è pulita."
 
 msgid "No results"
 msgstr "Nessun risultato"
@@ -726,7 +630,7 @@ msgid "Series Style:"
 msgstr "Stile della serie:"
 
 msgid "Show"
-msgstr "Spettacolo"
+msgstr "Mostra"
 
 msgid "Show Backdrops:"
 msgstr "Mostra fondali:"
@@ -753,16 +657,7 @@ msgid ""
 "Orphaned Movies/Series: %s\n"
 "New Series: %s\n"
 "New Movies: %s"
-msgstr ""
-"Ora di inizio: %s\n"
-"Ora di fine: %s\n"
-"Totale file scansionati: %s\n"
-"Richieste database TheTVDb: %s\n"
-"TMDb Richieste database: %s\n"
-"Film/serie orfani: %s\n"
-"Nuove serie: %s\n"
-"Nuovi film: %s\n"
-"\n"
+msgstr "Ora di inizio: %s\nOra di fine: %s\nTotale file scansionati: %s\nRichieste database TheTVDb: %s\nTMDb Richieste database: %s\nFilm/serie orfani: %s\nNuove serie: %s\nNuovi film: %s"
 
 msgid "Stop Button: Mark movie as seen"
 msgstr "Pulsante Interrompi: contrassegna il film come visto"
@@ -783,11 +678,7 @@ msgstr "Linguaggio TMDb:"
 msgid ""
 "TMDb Movie Update Error:\n"
 "Series Folder"
-msgstr ""
-"\n"
-"Errore aggiornamento filmato \n"
-"TMDb: cartella \n"
-"Series"
+msgstr "Errore aggiornamento filmato \nTMDb: cartella \nSeries"
 
 msgid "TMDb Results"
 msgstr "Risultati di TMDb"
@@ -797,9 +688,7 @@ msgstr "Pulsante testo: Modifica database"
 
 #, fuzzy
 msgid "The List of Movie Folder cannot be deleted."
-msgstr ""
-"\n"
-"L'elenco delle cartelle dei film non può essere eliminato."
+msgstr "L'elenco delle cartelle dei film non può essere eliminato."
 
 msgid ""
 "The Movie Browser Database will be rebuilt now. Depending on the number of your Movies, this can take several minutes.\n"
@@ -816,9 +705,7 @@ msgstr ""
 
 #, fuzzy
 msgid "TheTVDb API Server is not reachable."
-msgstr ""
-"\n"
-"Il server API TVDb non è raggiungibile."
+msgstr "Il server API TVDb non è raggiungibile."
 
 msgid "TheTVDb API key successfully imported!"
 msgstr "La chiave API TVDb è stata importata con successo!"
@@ -831,33 +718,21 @@ msgid ""
 "This will delete %s from the Database and from the Movie Folder!\n"
 "\n"
 "Do you want to continue?"
-msgstr ""
-"\n"
-"Questa operazione eliminerà %s dal database e dalla cartella dei film!\n"
-"\n"
-"Vuoi continuare?"
+msgstr "Questa operazione eliminerà %s dal database e dalla cartella dei film!\n\nVuoi continuare?"
 
 #, fuzzy
 msgid ""
 "This will delete %s from the Database and put it on the Blacklist, so the Movie will be ignored by future Database Updates.\n"
 "\n"
 "Do you want to continue?"
-msgstr ""
-"\n"
-"Questo eliminerà %s dal database e lo inserirà nella lista nera, quindi il film verrà ignorato dai futuri aggiornamenti del database.\n"
-"\n"
-"Vuoi continuare?"
+msgstr "Questo eliminerà %s dal database e lo inserirà nella lista nera, quindi il film verrà ignorato dai futuri aggiornamenti del database.\n\nVuoi continuare?"
 
 #, fuzzy
 msgid ""
 "This will delete all %s entries from the Database but not from the Movie Folder.\n"
 "\n"
 "Do you want to continue?"
-msgstr ""
-"\n"
-"Questa operazione eliminerà tutte le voci %s dal database ma non dalla cartella dei filmati.\n"
-"\n"
-"Vuoi continuare?"
+msgstr "Questa operazione eliminerà tutte le voci %s dal database ma non dalla cartella dei filmati.\n\nVuoi continuare?"
 
 msgid "Timer Database Update:"
 msgstr "Aggiornamento del database dei timer:"
@@ -885,9 +760,7 @@ msgstr "Aggiorna database con timer:"
 
 #, fuzzy
 msgid "Update Movie Browser Database?"
-msgstr ""
-"\n"
-"Aggiornare il database del browser dei film?"
+msgstr "Aggiornare il database del browser dei film?"
 
 msgid "Update Movie/Series"
 msgstr "Aggiorna film/serie"
