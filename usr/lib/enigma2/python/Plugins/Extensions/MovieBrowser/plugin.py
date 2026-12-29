@@ -14648,18 +14648,13 @@ class helpScreen(Screen):
         return "\n".join(line for line in lines)
 
 
-_update_asked = [False]
-
-
 def checkOnOpen(sess):
-    if _update_asked[0]:
-        return
-    _update_asked[0] = True
+    # silent, at most once a day: a popup appears only for a new version
     try:
         from .updater import PluginUpdater
         PluginUpdater(sess, __version__, 'open').start()
-    except Exception:
-        pass
+    except Exception as e:
+        print('[MovieBrowser] update check: ' + str(e))
 
 
 def main(session, **kwargs):

@@ -35,6 +35,7 @@ from Components.config import (
     ConfigSelection,
     ConfigSlider,
     ConfigSubsection,
+    ConfigInteger,
     ConfigText,
     ConfigYesNo,
     NoSave,
@@ -267,8 +268,9 @@ config.plugins.moviebrowser.discoveroverlay = ConfigSelection(default='medium', 
     ('off', _('Off')), ('light', _('Light')), ('medium', _('Medium')), ('dark', _('Dark'))])
 config.plugins.moviebrowser.keyassign = ConfigSelection(
     default='open', choices=[('open', _('Open'))])
-config.plugins.moviebrowser.autoupdate = ConfigSelection(default='off', choices=[(
-    'off', _('Off')), ('check', _('Check only')), ('install', _('Install automatically'))])
+config.plugins.moviebrowser.updatecheck = ConfigYesNo(default=True)
+config.plugins.moviebrowser.lastcheck = ConfigInteger(
+    default=0, limits=(0, 9999999999))
 config.plugins.moviebrowser.transparency = ConfigSlider(
     default=255, limits=(100, 255))
 
@@ -1852,6 +1854,14 @@ class movieBrowserConfig(ConfigListScreen, Screen):
             getConfigListEntry(
                 _('Movie Browser Key Assignment:'),
                 config.plugins.moviebrowser.keyassign))
+        list.append(
+            getConfigListEntry(
+                _('Notify New Plugin Versions:'),
+                config.plugins.moviebrowser.updatecheck))
+        list.append(
+            getConfigListEntry(
+                _('Check for Plugin Update:'),
+                config.plugins.moviebrowser.update))
         self["config"].list = list
         self["config"].l.setList(list)
 
@@ -1961,9 +1971,9 @@ class movieBrowserConfig(ConfigListScreen, Screen):
 
     def checkPluginUpdate(self):
         if config.plugins.moviebrowser.update.value:
-            from .plugin import version
+            from . import __version__
             from .updater import PluginUpdater
-            PluginUpdater(self.session, version).start()
+            PluginUpdater(self.session, __version__).start()
         config.plugins.moviebrowser.update.setValue(False)
         config.plugins.moviebrowser.update.save()
         configfile.load()
