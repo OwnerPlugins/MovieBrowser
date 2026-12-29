@@ -205,7 +205,10 @@ class movieBrowserMetrix(Screen):
             self.skin = f.read()
         if flatart.AVAILABLE:
             # The overlay is blended once into the backdrop: one opaque layer
-            self.skin = sub(r'<ePixmap[^>]*/overlay-mx\.png"[^>]*/>', '', self.skin)
+            self.skin = sub(
+                r'<ePixmap[^>]*/overlay-mx\.png"[^>]*/>',
+                '',
+                self.skin)
         Screen.__init__(self, session)
         self.oldService = self.session.nav.getCurrentlyPlayingServiceReference()
         self.__event_tracker = ServiceEventTracker(
@@ -9933,7 +9936,8 @@ def discoverSkin(fhd, skindir):
         'size="%d,%d"' % (S(1920), S(1080)), 'size="%d,%d"' % (W, H)))
     x.append(pix('overlay', 0, 0, 1920, 1080, z=-4))
     # Opaque panels: nothing big to blend on every redraw
-    for name, y, h in (('panel_info', 190, 445), ('panel_row', ROW_Y, 1080 - ROW_Y)):
+    for name, y, h in (('panel_info', 190, 445),
+                       ('panel_row', ROW_Y, 1080 - ROW_Y)):
         x.append(pix(name, 30, y, 1860, h, z=-3).replace('"blend"', '"off"'))
     x.append(lab('head', 60, 30, 1200, 60, 40, '#B0B0B0'))
     for i in range(4):
