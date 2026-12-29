@@ -46,7 +46,6 @@ from Screens.Standby import TryQuitMainloop
 from Screens.VirtualKeyBoard import VirtualKeyBoard
 from Tools.Directories import fileExists
 from twisted.web.client import downloadPage
-from . import flatart
 from . import _, PY3, __version__
 from .library import (
     convert_size,
@@ -186,7 +185,7 @@ default_banner = "/".join([skin_directory, "pic",
 default_backdropm1v = "/".join([skin_directory,
                                "pic", "browser", "default_backdrop.m1v"])
 infoBackPNG = "/".join([skin_directory, "pic",
-                       "browser", "info_small_back_opaque.png"])
+                       "browser", "info_small_back.png"])
 infosmallBackPNG = infoBackPNG
 goldFramePNG = "/".join([skin_directory, "pic",
                          "browser", "goldframe.png"])
@@ -203,12 +202,6 @@ class movieBrowserMetrix(Screen):
         skin = join(skin_path, "movieBrowserMetrix.xml")
         with open(skin, "r") as f:
             self.skin = f.read()
-        if flatart.AVAILABLE:
-            # The overlay is blended once into the backdrop: one opaque layer
-            self.skin = sub(
-                r'<ePixmap[^>]*/overlay-mx\.png"[^>]*/>',
-                '',
-                self.skin)
         Screen.__init__(self, session)
         self.oldService = self.session.nav.getCurrentlyPlayingServiceReference()
         self.__event_tracker = ServiceEventTracker(
@@ -2262,26 +2255,6 @@ class movieBrowserMetrix(Screen):
             self['poster'].hide()
         return
 
-    def setBackdropFile(self, path):
-        """Show a backdrop; the dark overlay is blended into it in a thread (needs pillow)."""
-        self._backdropFile = path
-
-        def show(flat=None):
-            if self._backdropFile != path or not self['backdrop'].instance:
-                return
-            self["backdrop"].instance.setScale(1)
-            self["backdrop"].instance.setPixmapFromFile(flat or path)
-            self['backdrop'].show()
-
-        if not flatart.AVAILABLE:
-            show()
-            return
-        size = self["backdrop"].instance.size()
-        size = (size.width(), size.height())
-        overlay = "/".join([skin_directory, "pic", "setup", "overlay-mx.png"])
-        flatart.composeAsync(path, size, [(overlay, 0, 0, size[0], size[1])],
-                             "/tmp/moviebrowser_flat", show)
-
     def showBackdrops(self, index):
         try:
             backdropurl = self.backdroplist[index]
@@ -2295,7 +2268,9 @@ class movieBrowserMetrix(Screen):
                         self['backdrop'].hide()
                         popen("/usr/bin/showiframe '%s'" % backdrop_m1v)
                     elif fileExists(backdrop) and getsize(backdrop) > 0:
-                        self.setBackdropFile(backdrop)
+                        self["backdrop"].instance.setScale(1)
+                        self["backdrop"].instance.setPixmapFromFile(backdrop)
+                        self['backdrop'].show()
                         popen('/usr/bin/showiframe %s' % no_m1v)
                     else:
                         if 'themoviedb.org' in backdropurl or 'image.tmdb.org' in backdropurl:
@@ -2315,7 +2290,9 @@ class movieBrowserMetrix(Screen):
                         popen('/usr/bin/showiframe %s' % no_m1v)
 
                 elif fileExists(backdrop) and getsize(backdrop) > 0:
-                    self.setBackdropFile(backdrop)
+                    self["backdrop"].instance.setScale(1)
+                    self["backdrop"].instance.setPixmapFromFile(backdrop)
+                    self['backdrop'].show()
 
                 else:
                     if 'themoviedb.org' in backdropurl or 'image.tmdb.org' in backdropurl:
@@ -2342,7 +2319,9 @@ class movieBrowserMetrix(Screen):
                 f.write(output)
             if fileExists(backdrop):
                 if self["backdrop"].instance:
-                    self.setBackdropFile(backdrop)
+                    self["backdrop"].instance.setScale(1)
+                    self["backdrop"].instance.setPixmapFromFile(backdrop)
+                    self['backdrop'].show()
         except Exception as e:
             print('error ', str(e))
             self['backdrop'].hide()
@@ -2354,9 +2333,13 @@ class movieBrowserMetrix(Screen):
                 self['backdrop'].hide()
                 popen("/usr/bin/showiframe '%s'" % default_backdropm1v)
             elif fileExists(default_backdrop):
-                self.setBackdropFile(default_backdrop)
+                self["backdrop"].instance.setScale(1)
+                self["backdrop"].instance.setPixmapFromFile(default_backdrop)
+                self['backdrop'].show()
         elif fileExists(default_backdrop):
-            self.setBackdropFile(default_backdrop)
+            self["backdrop"].instance.setScale(1)
+            self["backdrop"].instance.setPixmapFromFile(default_backdrop)
+            self['backdrop'].show()
         return
 
     def _update_display(self):
@@ -6312,8 +6295,8 @@ class movieBrowserPosterwall(Screen):
             skincontent = ' <screen name="movieBrowserPosterwall" position="center,center" size="1280,720" flags="wfNoBorder" title="  ">'
             skincontent += ' <widget name="backdrop" position="0,0" size="1280,720" scale="1" alphatest="on" transparent="0" zPosition="-5"/>'
             skincontent += ' <widget name="goldframe" position="0,0" size="160,230" scale="1" alphatest="blend" transparent="1" zPosition="-1"/>'
-            skincontent += ' <widget name="infoback" position="5,620" size="1270,95" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/browser/overlay_1270x95.png" scale="1" alphatest="off" transparent="1" zPosition="2"/>'
-            skincontent += ' <widget name="plotfullback" position="730,25" size="525,430" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/browser/overlay_525x430.png" scale="1" alphatest="off" transparent="1" zPosition="-1"/>'
+            skincontent += ' <widget name="infoback" position="5,620" size="1270,95" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/browser/overlay.png" scale="1" alphatest="off" transparent="1" zPosition="2"/>'
+            skincontent += ' <widget name="plotfullback" position="730,25" size="525,430" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/browser/overlay.png" scale="1" alphatest="off" transparent="1" zPosition="-1"/>'
             skincontent += ' <widget name="episodes" position="742,151" size="500,270" scrollbarMode="showOnDemand" transparent="1" zPosition="30"/>'
             skincontent += ' <widget name="plotfull" position="745,40" size="500,393" font="Regular;22" foregroundColor="#FFFFFF" transparent="1" zPosition="30"/>'
             skincontent += ' <widget name="ratings_up" position="65,641" size="210,21" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/browser/ratings.png" borderWidth="0" orientation="orHorizontal" transparent="1" zPosition="3"/>'
@@ -9935,10 +9918,8 @@ def discoverSkin(fhd, skindir):
     x.append(pix('backdrop', 0, 0, 1920, 1080, z=-5).replace(
         'size="%d,%d"' % (S(1920), S(1080)), 'size="%d,%d"' % (W, H)))
     x.append(pix('overlay', 0, 0, 1920, 1080, z=-4))
-    # Opaque panels: nothing big to blend on every redraw
-    for name, y, h in (('panel_info', 190, 445),
-                       ('panel_row', ROW_Y, 1080 - ROW_Y)):
-        x.append(pix(name, 30, y, 1860, h, z=-3).replace('"blend"', '"off"'))
+    x.append(pix('panel_info', 30, 190, 1860, 445, z=-3))
+    x.append(pix('panel_row', 30, ROW_Y, 1860, 1080 - ROW_Y, z=-3))
     x.append(lab('head', 60, 30, 1200, 60, 40, '#B0B0B0'))
     for i in range(4):
         x.append(lab('cat%d' % i, 60 + i * 340, 105, 340, 60, 40, shadow=True))

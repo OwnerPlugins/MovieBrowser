@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='4.5'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='4.6'
+changelog='Fixed flickering on OpenPLi; original pictures restored'
 
 
 TMPPATH=/tmp/MovieBrowser-install

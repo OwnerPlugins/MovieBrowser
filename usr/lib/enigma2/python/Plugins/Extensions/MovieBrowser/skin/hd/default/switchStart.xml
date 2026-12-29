@@ -2,7 +2,7 @@
 	<widget name="Title" render="Label" position="153,5" size="427,73" font="LCD;32" foregroundColor="#007fcfff" backgroundColor="#000000" transparent="1" zPosition="5" />
 	
 	<eLabel position="153,80" size="540,2" backgroundColor="#303030" zPosition="4" />
-	<ePixmap position="0,0" size="1280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/setup/main1_1280x720.png" zPosition="-1" />
+	<ePixmap position="0,0" size="1280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/setup/main1.png" zPosition="-1" />
 	<eLabel position="153,640" size="540,2" backgroundColor="#303030" zPosition="4" />
 	<eLabel text="MovieBrowser" position="280,7" size="467,80" font="LCD;68" foregroundColor="yellow" backgroundColor="#000000" transparent="1" zPosition="3" />
 	

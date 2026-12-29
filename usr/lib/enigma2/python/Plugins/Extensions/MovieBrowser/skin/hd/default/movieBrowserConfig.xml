@@ -1,7 +1,7 @@
 <screen name="movieBrowserConfig" title="Movie Browser Setup" position="center,center" size="1280,720" backgroundColor="#FF000000" flags="wfNoBorder">
 	<widget name="Title" render="Label" position="257,5" size="727,73" font="LCD;32" foregroundColor="#007fcfff" backgroundColor="#000000" transparent="1" zPosition="5"/>
 	<eLabel position="153,80" size="833,2" backgroundColor="#303030" zPosition="4"/>
-	<ePixmap position="0,0" size="1000,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/setup/main2_1000x720.png" zPosition="-2"/>
+	<ePixmap position="0,0" size="1000,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/setup/main2.png" zPosition="-2"/>
 	<ePixmap position="1000,0" size="280,720" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/hd/pic/setup/pC.png" zPosition="-1"/>
 	<eLabel position="153,640" size="833,2" backgroundColor="#303030" zPosition="4"/>
 	<widget name="config" position="147,100" size="840,233" itemHeight="33" scrollbarMode="showOnDemand" scrollbarWidth="7" backgroundColorSelected="#001b3c85" enableWrapAround="1" backgroundColor="#000000" transparent="1" zPosition="5"/>
