@@ -22,7 +22,7 @@
 		<widget name="country" position="1688,930" size="90,143" font="Regular;26" foregroundColor="#FFFFFF" halign="right" valign="center" transparent="1" zPosition="8"/>
 		<widget name="year" position="1785,930" size="98,143" font="Regular;26" foregroundColor="#FFFFFF" halign="right" valign="center" transparent="1" zPosition="9"/>
 		
-		<widget name="2infoback" position="38,38" size="788,645" alphatest="blend" transparent="1" zPosition="-1"/>
+		<widget name="2infoback" position="38,38" size="788,645" alphatest="off" transparent="1" zPosition="-1"/>
 		<widget name="2name" position="60,45" size="683,105" font="Regular;28" foregroundColor="#FFFFFF" valign="center" transparent="1" zPosition="13"/>
 		<widget name="2seen" position="743,45" size="60,60" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/fhd/pic/browser/seen.png" transparent="1" alphatest="on" zPosition="13"/>
 		
@@ -48,7 +48,7 @@
 		<widget name="2Genres" position="60,570" size="188,42" font="Regular;22" halign="left" foregroundColor="{color}" transparent="1" zPosition="28"/>
 		<widget name="2genres" position="60,615" size="750,42" font="Regular;22" foregroundColor="#FFFFFF" transparent="1" zPosition="29"/>
 		
-		<widget name="plotfullback" position="1095,38" size="788,645" alphatest="blend" transparent="1" zPosition="-1"/>
+		<widget name="plotfullback" position="1095,38" size="788,645" alphatest="off" transparent="1" zPosition="-1"/>
 		<widget name="plotfull" position="1118,60" size="750,590" font="Regular;22" foregroundColor="#FFFFFF" transparent="1" zPosition="30"/>
 		<widget name="eposter" position="1113,80" size="750,563" alphatest="on" transparent="1" zPosition="30"/>
 		<widget name="banner" position="1113,80" size="750,138" alphatest="on" transparent="1" zPosition="30"/>

@@ -2,9 +2,9 @@
 	<!-- Backdrop principale -->
 	<widget name="backdrop" position="0,0" size="1920,1080" scale="1" alphatest="on" transparent="0" zPosition="-2"/>
 	<!-- Overlay per info sinistra -->
-	<widget name="infoback" position="38,38" size="788,645" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/fhd/pic/browser/overlay.png" scale="1" alphatest="blend" transparent="1" zPosition="-1"/>
+	<widget name="infoback" position="38,38" size="788,645" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/fhd/pic/browser/overlay.png" scale="1" alphatest="off" transparent="1" zPosition="-1"/>
 	<!-- Overlay per plot destra -->
-	<widget name="plotfullback" position="1095,38" size="788,645" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/fhd/pic/browser/overlay.png" scale="1" alphatest="blend" transparent="1" zPosition="-1"/>
+	<widget name="plotfullback" position="1095,38" size="788,645" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser/skin/fhd/pic/browser/overlay.png" scale="1" alphatest="off" transparent="1" zPosition="-1"/>
 	<!-- Episodi/Stagioni -->
 	<widget name="episodes" position="1113,227" size="750,405" scrollbarMode="showOnDemand" transparent="1" zPosition="21"/>
 	<!-- Trama completa -->

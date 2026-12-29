@@ -1,5 +1,6 @@
 Package: enigma2-plugin-extensions-moviebrowser
-Version: 4.4
+Version: 4.5
+Recommends: python3-pillow
 Description: Movie Browser Plugin
 Architecture: all
 Section: extra
