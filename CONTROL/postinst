@@ -1,4 +1,16 @@
 #!/bin/sh
+EXTDIR="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser"
+SAVEDIR="/etc/enigma2/moviebrowser"
+
+# The database saved when the plugin was removed
+for file in database blacklist; do
+    if [ -s "$SAVEDIR/$file" ] && [ ! -s "$EXTDIR/db/$file" ]; then
+        mkdir -p "$EXTDIR/db"
+        cp -p "$SAVEDIR/$file" "$EXTDIR/db/$file" && rm -f "$SAVEDIR/$file"
+    fi
+done
+rmdir "$SAVEDIR" 2>/dev/null
+
 echo ""
 echo "╔══════════════════════════════════════╗"
 echo "║     Movie Browser Installation       ║"
@@ -15,3 +27,5 @@ echo "  • Press MENU in Movie Browser"
 echo ""
 echo "Enjoy your movies!"
 echo ""
+
+exit 0
