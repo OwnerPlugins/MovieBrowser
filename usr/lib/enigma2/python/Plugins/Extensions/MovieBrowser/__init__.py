@@ -8,7 +8,7 @@ from os import environ
 from os.path import exists
 from sys import version_info
 
-__version__ = "4.7"
+__version__ = "4.8"
 PluginLanguageDomain = 'moviebrowser'
 PluginLanguagePath = 'Extensions/MovieBrowser/locale'
 

@@ -1,42 +1,39 @@
-﻿#!/bin/sh
+#!/bin/sh
 # <!-- **************************************  -->
 # <!-- Don't Remove this Disclaimer            -->
 # <!-- **************************************  -->
-echo "   recoded by lululla                 "
-echo "*****************************************"
-echo "*     Install Moviebrowser Plugin       *"
-echo "*****************************************"
+# An update removes the old package too: the folder then holds the new files
+case "$1" in
+    upgrade|failed-upgrade|abort-*|disappear) exit 0 ;;
+esac
 
 EXTDIR="/usr/lib/enigma2/python/Plugins/Extensions/MovieBrowser"
+SAVEDIR="/etc/enigma2/moviebrowser"
 
-# Check installation
-if [ ! -d "$EXTDIR" ]; then
-    echo "*   ERROR: Plugin not installed!      *"
-    echo "*   Check opkg installation log       *"
-    exit 1
-fi
+echo "*****************************************"
+echo "*     Uninstall MovieBrowser            *"
+echo "*     recoded by lululla                *"
+echo "*****************************************"
 
-# Check basic files exist
-REQUIRED_FILES="plugin.py __init__.py"
-for file in $REQUIRED_FILES; do
-    if [ ! -f "$EXTDIR/$file" ]; then
-        echo "*   WARNING: Missing $file          *"
+# The user's database: a new installation takes it back (postinst)
+for file in database blacklist; do
+    if [ -s "$EXTDIR/db/$file" ]; then
+        mkdir -p "$SAVEDIR"
+        if ! cp -p "$EXTDIR/db/$file" "$SAVEDIR/$file"; then
+            echo "Database not saved: $EXTDIR is left there"
+            exit 0
+        fi
+        echo "Saved: $SAVEDIR/$file"
     fi
 done
 
-echo "*   ✓ Installation verified            *"
-echo "*****************************************"
-echo "*          Quick Guide:                *"
-echo "*   • VIDEO button: Start plugin       *"
-echo "*   • MENU in plugin: Setup            *"
-echo "*   • INFO button: Toggle info        *"
-echo "*   • TEXT button: Edit database      *"
+# Only files made while running are left here
+if [ -d "$EXTDIR" ]; then
+    rm -rf "$EXTDIR"
+fi
+
 echo "*****************************************"
 echo "*          ....done                     *"
+echo "*     Please restart Enigma2            *"
 echo "*****************************************"
-
-# Optional: Set executable permissions
-chmod 755 "$EXTDIR/plugin.py" 2>/dev/null
-chmod 755 "$EXTDIR/"*.py 2>/dev/null
-
 exit 0

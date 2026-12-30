@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='4.7'
-changelog='- Popup when a new version is available\n- Missing pictures and updater added'
+version='4.8'
+changelog='- Removing the plugin now removes its folder too\n- Your database is saved and comes back with a new installation'
 
 
 TMPPATH=/tmp/MovieBrowser-install
